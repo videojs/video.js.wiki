@@ -88,6 +88,7 @@ tech to support MPEG-DASH videos.
 * [videojs-aurora](https://github.com/Afterster/videojs-aurora): Allows you to play WAV, OGG, MP3, M4A, AAC and FLAC medias through Aurora.js within Video.js.
 * [videojs-java](https://github.com/Afterster/videojs-java): Allows you to play AIFF, AVI, GSM, MID, MPG, MP2, MOV, AU and WAV medias through Java within Video.js.
 * [videojs-flashls](https://github.com/tommyh/videojs-flashls): Allows you to play HLS files (m3u8) via the [flashls](https://github.com/mangui/flashls) project.
+* [videojs-ooyala](https://github.com/newscorpaus/videojs-ooyala): Video.js plugin to fetch videos from Ooyala.
 
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
