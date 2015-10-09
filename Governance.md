@@ -178,3 +178,22 @@ or else the discussion will continue. Simple majority wins.
 - Collaborators SHOULD ask for improvements to incorrect patches and SHOULD reject incorrect patches if the Contributor does not respond constructively.
 - Any Contributor who has value judgments on a correct patch SHOULD express these via their own patches.
 - Collaborators MAY commit changes to non-source documentation directly to the project.
+
+## Evolution of Public Contracts
+
+- All Public Contracts (APIs or protocols) SHOULD be documented.
+- All Public Contracts SHOULD have space for extensibility and experimentation.
+- A patch that modifies a stable Public Contract SHOULD not break existing applications unless there is overriding consensus on the value of doing this.
+- A patch that introduces new features to a Public Contract SHOULD do so using new names.
+- Old names SHOULD be deprecated in a systematic fashion by marking new names as "experimental" until they are stable, then marking the old names as "deprecated".
+- When sufficient time has passed, old deprecated names SHOULD be marked "legacy" and eventually removed.
+- Old names SHALL NOT be reused by new features.
+- When old names are removed, their implementations MUST provoke an exception (assertion) if used by applications.
+
+## Technical Steering Committee (a.k.a Project Administration)
+
+- The project founders SHALL act as Administrators to manage the set of project Collaborators.
+- The Administrators SHALL ensure their own succession over time by promoting the most effective Collaborators.
+- A new Contributor who makes a correct patch SHALL be invited to become a Collaborator.
+- Administrators MAY remove Collaborators who are inactive for an extended period of time, or who repeatedly fail to apply this process accurately.
+- Administrators SHOULD block or ban "bad actors" who cause stress and pain to others in the project. This should be done after public discussion, with a chance for all parties to speak. A bad actor is someone who repeatedly ignores the rules and culture of the project, who is needlessly argumentative or hostile, or who is offensive, and who is unable to self-correct their behavior when asked to do so by others.
