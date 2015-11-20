@@ -95,5 +95,6 @@ tech to support MPEG-DASH videos.
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
 * [polymer-videojs](https://github.com/addyosmani/video-js): A video.js element for the [Polymer web components framework](http://www.polymer-project.org)
 * [slideMe](https://github.com/InnovationEnterprise/slideme-ie): Plugin build on top of Video.js to play image presentations or almost anything.
+* [vjs-video](http://lonnygomes.github.io/vjs-video/): An [angular.js](https://angularjs.org) directive for video.js.
 
 ------
