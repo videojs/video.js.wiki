@@ -73,6 +73,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-resolution-switcher](https://github.com/kmoskwiak/videojs-resolution-switcher): A video.js plugin which allows to choose video resolution (works only with video.js v5)
 * [videojs-countdown](https://github.com/mister-ben/videojs-countdown): Autoplay countdown timer that starts when the player is scrolled into view.
 * [videojs-resume](https://github.com/sprice/videojs-resume): Resume playback of a video from the point in time it was left.
+* [videojs-audio-tracks](https://github.com/sprice/videojs-audio-tracks): Use the Audio Tracks API to play multiple audio tracks from a single video.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
