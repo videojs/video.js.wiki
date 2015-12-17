@@ -5,8 +5,7 @@ When you add a skin to this page, have a look at how others have done so, it sho
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # [Skins](#plugins)
-
-* [example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.
+* <s>[example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.</s>
 * [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
 * [Sublime](https://github.com/cabin/videojs-sublime-skin) - Created by Cabin for [omfgco](http://omfgco.com)
 * [Flat](http://codecanyon.net/item/flat-skin-retina-for-videojs-4/12996945) - Skin with Flat style, unlimited colors, change color with LESS file
