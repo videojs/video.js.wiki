@@ -79,6 +79,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-audio-tracks](https://github.com/sprice/videojs-audio-tracks): Use the Audio Tracks API to play multiple audio tracks from a single video.
 * [videojs-responsive-layout](https://github.com/hartman/videojs-responsive-layout): Adapt the layout of the control bar depending on the width of the player, using the Video.js 5 responsive classes.
 * [videojs-suggestedVideoEndcap](https://github.com/jmccraw/videojs-suggestedVideoEndcap): Creates an endcap screen with a grid of suggested video links to watch.
+* [videojs-socialShare](https://github.com/jmccraw/videojs-socialShare): Creates a Twitter and/or Facebook social share button on hover over the video player.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
