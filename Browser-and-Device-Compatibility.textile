@@ -1,4 +1,4 @@
-# WARNING THIS PAGE IS OUTDATED
+*WARNING THIS PAGE IS OUTDATED*
 
 Please help test an update this compatibility table. The table is based on the Video for Everybody "test page":http://camendesign.com/code/video_for_everybody/test.html which is used by VideoJS for the embed code. Compatibility for non-HTML5 browsers and devices should be the same as VfE. If not, please describe the issue in detail.
 
