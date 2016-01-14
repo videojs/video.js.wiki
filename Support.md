@@ -1,24 +1,27 @@
 Having problems with Video.js? Did you double check the [getting started](https://github.com/videojs/video.js/blob/stable/docs/guides/setup.md) guide and other [documentation](https://github.com/videojs/video.js/blob/stable/docs/index.md)? If you still can't get things working, follow the matrix below before opening an issue.
 
-- **Is your problem specific to a [plugin](https://github.com/videojs/video.js/wiki/Plugins) that uses Video.js?**
-  - If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
+### Is your problem specific to a [plugin](https://github.com/videojs/video.js/wiki/Plugins) that uses Video.js?
+If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
 
-- **Having problems installing or using Video.js on your website?**
-  - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to Stack Overflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video). Stack Overflow is a great resource, but to get the most out of it :
-    - Search first to see if the question has been answered, and also see the [questions with most votes](http://stackoverflow.com/questions/tagged/video.js?sort=votes&pageSize=50). If you find a question that appears similar but is not the same, that's good information too &mdash; mention that in you question and explain the distinction. Suspected duplicates get down-voted by the SO community.
-    - Follow [Stack Overflow's guidelines](http://stackoverflow.com/help/how-to-ask) on how to ask good questions. Stack Overflow users can quick to vote down questions they consider "low quality", which makes them less likely to be seen by others who could help. 
-    - Stick to Stack Overflow's Q&A format. If you ask a new question as an answer or comment on another question, it probably will not be noticed.
-    - Use the `video.js` tag and other tags if they are relevant to the question.
-    - Make sure it's clear that you're talking about video.js. This helps ensure that the answers you get are relevant and not something only applicable to a plain HTML5 video element. This is especially important if you add high-traffic tags such as `jquery` or `javascript`.
-    - Include the version of video.js and any plugins you are using.
-    - Include your code and what you've tried. Providing a simple test case on e.g. [jsbin](http://jsbin.com) is very helpful.
-    - Help others too by answering questions and using the voting system. Up-voting and accepting good answers helps others find solutions that work. Down-voting bad or misleading answers helps others avoid them.
+### Having problems installing or using Video.js on your website?
+The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to Stack Overflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video).
 
-- **Have an awesome feature you added (or idea for one)?**
-  - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/stable/docs/guides/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
+Stack Overflow is a great resource, but to get the most out of it it is important to follow their guidelines. The community moderation is sometimes harsh, and "bad" questions tend to be downvoted and closed before you will get an answer.
 
-- **Find something wrong with the website?**
-  - The website has its own [repository](https://github.com/videojs/videojs.com), so please let us know there.
+  - **Avoid duplicates:** Search first to see if the question has been answered, and also see the [questions with most votes](http://stackoverflow.com/questions/tagged/video.js?sort=votes&pageSize=50). If you find a question that appears similar but is not the same, that's good information too &mdash; link to that in you question and explain the distinction.
+  - **Write "good" questions:** Follow [Stack Overflow's guidelines](http://stackoverflow.com/help/how-to-ask) on how to ask good questions. Stack Overflow users can quick to vote down questions they consider "low quality", which makes them less likely to be seen by others who could help. 
+  - **Stick to Stack Overflow's Q&A format:** If you ask a new question as an answer or comment on another question, it probably will not be noticed.
+  - **Tag the question:** Use the `video.js` tag and other tags that are relevant to the question. Avoid adding only tenuously relative tags, as this could attract downvotes. 
+  - **Be clear that you're talking about video.js:** This helps ensure that the answers you get are relevant and not something only applicable to a plain HTML5 video element. This is especially important if you add high-traffic tags such as `jquery` or `javascript`.
+  - **Be specific:** Include the version of video.js and any plugins you are using.
+  - **Include your code and what you've tried:** Provide a [minimal, complete and verifiable example](http://stackoverflow.com/help/mcve) so others can reproduce your problem. Stack Overflow likes you to put the code directly in the question, otherwise sites such as [jsbin](http://jsbin.com) are useful to host a simplified test case.
+  - **Help others:** Answer questions and use the voting system. Up-voting and accepting good answers helps others find solutions that work. Down-voting bad or misleading answers helps others avoid them.
+
+### Have an awesome feature you added (or idea for one)?
+That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/stable/docs/guides/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
+
+### Find something wrong with the website?
+The website has its own [repository](https://github.com/videojs/videojs.com), so please let us know there.
 
 ## No seriously, it's a bug.
 If none of the above applies to you and you believe you've found a bug in Video.js, please create a new issue for it. One of the most important things you can give us to help solve the problem is a [reduced test case](http://css-tricks.com/reduced-test-cases/), so before doing anything else, try your best to create one. We have a [starter template](http://jsbin.com/axedog/9999/edit) on JSBin that you can use.
