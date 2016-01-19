@@ -81,6 +81,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-suggestedVideoEndcap](https://github.com/jmccraw/videojs-suggestedVideoEndcap): Creates an endcap screen with a grid of suggested video links to watch.
 * [videojs-socialShare](https://github.com/jmccraw/videojs-socialShare): Creates a Twitter and/or Facebook social share button on hover over the video player.
 * [videojs-afk-monitor](https://github.com/TylerZubke/Videojs-AFK-Monitor): Prompts user to continue watching after certain period of inactivity.
+
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
