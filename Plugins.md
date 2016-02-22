@@ -82,6 +82,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-socialShare](https://github.com/jmccraw/videojs-socialShare): Creates a Twitter and/or Facebook social share button on hover over the video player.
 * [videojs-afk-monitor](https://github.com/TylerZubke/Videojs-AFK-Monitor): Prompts user to continue watching after certain period of inactivity.
 * [videojs-sc](https://github.com/jpriebe/videojs-sc): Adobe Analytics (SiteCatalyst)
+* [videojs-abloop] (https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
