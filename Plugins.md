@@ -83,7 +83,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-afk-monitor](https://github.com/TylerZubke/Videojs-AFK-Monitor): Prompts user to continue watching after certain period of inactivity.
 * [videojs-sc](https://github.com/jpriebe/videojs-sc): Adobe Analytics (SiteCatalyst)
 * [videojs-abloop] (https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
-
+* [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
@@ -102,7 +102,7 @@ tech to support MPEG-DASH videos.
 * [videojs-ooyala](https://github.com/newscorpaus/videojs-ooyala): Video.js plugin to fetch videos from Ooyala.
 * [videojs-wistia](https://github.com/ryanpatrickcook/videojs-wistia): Allows you to play Wistia videos within VideoJS.
 * [videojs-ogvjs](https://github.com/hartman/videojs-ogvjs): Allows you to play Ogg Vorbis/Theora HTML5 videos using [ogv.js](https://github.com/brion/ogv.js) Javascript decoding; for browsers like Safari and IE that do not yet support patent-free formats natively.
-* [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
+
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
 * [polymer-videojs](https://github.com/addyosmani/video-js): A video.js element for the [Polymer web components framework](http://www.polymer-project.org)
