@@ -8,6 +8,9 @@ When you add a plugin to this page, have a look at how others have done so, it s
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # Plugins
+* [NPM registered plugins](https://www.npmjs.com/browse/keyword/videojs-plugin)
+* [Bower registered plugins](http://bower.io/search/?q=videojs-plugin)
+
 #### Contrib Plugins
 Larger projects covering common but optional extensions of the player. (See the [django definition](http://jacobian.org/writing/what-is-django-contrib/))
 * [videojs-contrib-hls](https://github.com/videojs/videojs-contrib-hls): Add HTTP Live Streaming (HLS) support in desktop browsers (via Flash)
