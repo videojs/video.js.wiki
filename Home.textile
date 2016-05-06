@@ -4,3 +4,4 @@ Welcome to the Video.js wiki!
 [[Plugins]]
 [[Skins]]
 [[5.0 Change Details]]
+[[Tutorials]]
