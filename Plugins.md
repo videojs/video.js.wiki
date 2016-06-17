@@ -87,6 +87,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-sc](https://github.com/jpriebe/videojs-sc): Adobe Analytics (SiteCatalyst)
 * [videojs-abloop] (https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
 * [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
+
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
