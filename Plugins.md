@@ -63,7 +63,6 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-seek](https://github.com/aervans/videojs-seek): Seeks to a specific time point specified by a query string parameter.
 * [videojs-preroll](https://github.com/dirkjanm/videojs-preroll): Simple preroll plugin that displays an advertisement before the main video
 * [videojs-framebyframe](https://github.com/erasche/videojs-framebyframe): Adds buttons for stepping through a video frame by frame
-* [videojs-loopbutton](https://github.com/CharlotteDunois/videojs-loopbutton): Adds a loop button to the player
 * [videojs-ABdm](https://github.com/Catofes/videojsABdm): Use CommentCoreLibrary to show comments (whic is called as DanMu) during playing. 
 * [videojs-ass](https://github.com/SunnyLi/videojs-ass): Adds Advanced SubStation Alpha subtitles support.
 * [videojs-transcript](https://github.com/walsh9/videojs-transcript): Display an interactive transcript from caption or subtitle tracks.
