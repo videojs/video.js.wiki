@@ -37,6 +37,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): easily create a playlist of videos. Gives some methods to videojs and provides useful events to allow customization.
+* [videojs-playlist-thumbs](https://github.com/manelpb/videojs-playlist-thumbs): plays videos (youtube or local) in a loop and show a sidebar with the videos list with thumbnail and title.
 * [videojs-playlist (```<video>``` or ```<audio>```)](https://github.com/tim-peterson/videojs-playlist): designed for **video** or **audio** playlists. Plays tracks continuously or by selecting them.
 * [videojs-persistvolume](https://github.com/theonion/videojs.persistvolume.js): remembers the volume last set by the user and applies it to new instances of player.
 * [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): a plugin to easily rotate or zoom in a video.
@@ -49,6 +50,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
 * [videojs-progressTips](https://github.com/mickey/videojs-progressTips): Tooltip on hover of the progressbar with the time.
 * [videojs-logobrand](https://github.com/Mewte/videojs-logobrand): Add a logo/brand image to the player that appears/disappears with the controls. (also useful as a basic plugin template for learning how Video.JS plugins work.
+* [videojs-brand](https://github.com/manelpb/videojs-brand): Simple plugin that adds your logo brand in the player controls.
 * [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
 * [videojs-chromecast](https://github.com/kim-company/videojs-chromecast): Display a chromecast Button on Control Bar video.js players.
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
