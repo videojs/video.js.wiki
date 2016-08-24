@@ -53,6 +53,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-brand](https://github.com/manelpb/videojs-brand): Simple plugin that adds your logo brand in the player controls.
 * [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
 * [videojs-chromecast](https://github.com/kim-company/videojs-chromecast): Display a chromecast Button on Control Bar video.js players.
+* [videojs-chromecast](https://github.com/benjipott/video.js-chromecast): Display a chromecast Button on Control Bar video.js 5. players.
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
 * [videojs-sharing](https://github.com/brianpkelley/video-js-4-plugins/tree/master/addThis): Add a menu to the control bar to share the video/page using the addThis API (no account required)
 * [videojs-stereopanner](https://github.com/cladera/videojs-stereopanner): Adds stereo channel panning functions
