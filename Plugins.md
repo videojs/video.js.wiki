@@ -119,5 +119,6 @@ tech to support MPEG-DASH videos.
 * [slideMe](https://github.com/InnovationEnterprise/slideme-ie): Plugin build on top of Video.js to play image presentations or almost anything.
 * [vjs-video](http://lonnygomes.github.io/vjs-video/): An [angular.js](https://angularjs.org) directive for video.js.
 * [afterglow](http://afterglowplayer.com): A super simple video player implementation based on video.js, taking out the hassle of setting everything up.
+* [videojs-webextension](https://github.com/BrandonOCasey/videojs-webextension): An extension for chrome and firefox to play back m3u8 playlists using video.js in a pseudo native way
 
 ------
