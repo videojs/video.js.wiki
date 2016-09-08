@@ -11,3 +11,4 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Sublime](https://github.com/cabin/videojs-sublime-skin) - Created by Cabin for [omfgco](http://omfgco.com)
 * [Sublime for videojs v5](http://codepen.io/zanechua/pen/GozrNe) - Updated for videojs V5
 * [Flat](http://codecanyon.net/item/flat-skin-retina-for-videojs-4/12996945) - Skin with Flat style, unlimited colors, change color with LESS file. Support video.js [v5](http://codecanyon.net/item/flat-skin-retina-for-videojs-5/14291168)
+* [Tube](https://codecanyon.net/item/tube-skin-retina-for-videojs/17661814) - Skin with Tube style, unlimited colors, retina ready & fully responsive.
