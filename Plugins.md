@@ -112,6 +112,8 @@ tech to support MPEG-DASH videos.
 * [videojs-replay](https://github.com/hartman/videojs-replay) Turns the play/pause toggle into a replay button after playback has ended.
 * [videojs-watermark](https://github.com/dotsub/videojs-watermark) Display a configurable watermark in the video player.
 * [videojs-ad-scheduler](http://stevennick.github.io/videojs-ad-scheduler) VMAP based advertisement scheduler for video.js.
+* [videojs-dashjs-p2p](https://github.com/streamroot/videojs5-dashjs-p2p-source-handler) Video.js 5.0+ HLS(hls.js) source handler with P2P assisted playback.
+* [videojs-hlsjs-p2p](https://github.com/streamroot/videojs5-hlsjs-p2p-source-handler) Video.js 5.0+ MPEG-DASH(dash.js) source handler(based on videojs-contrib-dash) with P2P assisted playback.
 
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
