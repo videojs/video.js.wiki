@@ -1,6 +1,6 @@
 #### Creating a plugin
 View the [plugin docs](https://github.com/videojs/video.js/blob/master/docs/guides/plugins.md).
-If you'd like a head-start on the scaffolding for a new video.js plugin, check out the [Yeoman video.js plugin generator](https://github.com/dmlap/generator-videojs-plugin).
+If you'd like a head-start on the scaffolding for a new video.js plugin, check out the [Yeoman video.js plugin generator](https://github.com/videojs/generator-videojs-plugin).
 
 #### Adding to this page
 When you add a plugin to this page, have a look at how others have done so, it should be a single item, with a link to the project's source code or home page, and a short description (one line after formatting has been applied).
