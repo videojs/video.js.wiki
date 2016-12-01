@@ -29,6 +29,17 @@ Common non-core issues include:
     --> ask them to submit an issue on the specific project  
     --> close issue
 
+### Case: Did not follow issue template
+
+```
+if it doesn't sound like a potential video.js bug
+  --> add appropriate boilerplate
+  --> close the issue
+else
+  --> add appropriate boilerplate
+  --> add "needs: reduced test case" tag
+```
+
 ### Case: Feature/Enhancement Request
 
     if it's already supported through the core or a plugin
@@ -101,6 +112,14 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 
 > Cheers!  
 > @heff
+```
+
+### Did not follow the template response
+
+```
+Thanks for submitting a bug report!
+
+Unfortunately, this issue was closed because we cannot accept bug reports that do not adequately follow [the issue template](https://github.com/videojs/video.js/blob/master/.github/ISSUE_TEMPLATE.md). Following this template provides the Video.js team with a way to reproduce and investigate the bug you are reporting. If you are able to update your issue to follow the template and provide more information, we will be glad to confirm and reopen your issue.
 ```
 
 ### Bug report first response
