@@ -90,6 +90,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-abloop] (https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
 * [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
 * [videojs-bug](https://github.com/teamcoco/videojs-bug): Adds a TV-style logo bug with configurable options to your video.
+* [videojs-upnext](https://github.com/fgodino/videojs-upnext): Displays a countdown with the same style as Youtube's when the video ends.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
