@@ -17,7 +17,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-contrib-ads](https://github.com/videojs/videojs-contrib-ads): Provides common functionality needed by video advertisement libraries working with video.js
 
 #### Community Plugins
-* [videojs-airplay] (https://github.com/jgubman/videojs-airplay): Adds an airplay button if the browser supports the WebKitPlaybackTargetAvailabilityEvent
+* [videojs-airplay](https://github.com/jgubman/videojs-airplay): Adds an airplay button if the browser supports the WebKitPlaybackTargetAvailabilityEvent
 * [videojs-DEL](https://github.com/ilovecode1/video.js-del-plugin): A plugin that is for Doing Ending Leaving (Yes, thats what it stands for!)!
 * [videojs-Background](https://github.com/matthojo/videojs-Background): A plugin that allows for videos to be displayed as a full background to any element.
 * [videojs-endcapCTA] (https://github.com/wulfsolter/videojs-endcapCTA): A plugin for custom CTA (Call To Action) to be displayed at end of video. Super simple displaying of your HTML -  E.g. a contact form, a buy now button or a link to product/store.
