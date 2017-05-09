@@ -43,6 +43,20 @@ videojs.log(player.src().src); // 'foo.mp4'
 
 However, because middleware assumes asynchrony in order to support advanced workflows - like making server calls for custom source selection - Video.js cannot guarantee the above code to work.
 
+Another common pattern we've seen when people call `src()` is to call another method like `play()` immediately after:
+
+```js
+player.src({type: 'video/mp4', src: 'foo.mp4'});
+player.play();
+```
+
+This _might not_ work in Video.js 6. Code like this should be migrated to use a one-off `player.ready()` callback:
+
+```js
+player.src({type: 'video/mp4', src: 'foo.mp4'});
+player.ready(player.play);
+```
+
 ## UI and Accessibility Changes
 The UI and accessibility changes that were made in Video.js 6 mean that the HTML and CSS may have changed along with them. Some key components that have changed markup:
 
