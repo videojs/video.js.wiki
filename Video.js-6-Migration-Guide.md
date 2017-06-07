@@ -67,7 +67,7 @@ The UI and accessibility changes that were made in Video.js 6 mean that the HTML
 Custom skins with a lot of customization may have to adjust for these changes.
 
 ## Deprecations
-Several methods from Video.js 5 were deprecated and many methods (but not all) that were deprecated in 5 are removed in 6.
+Several methods from Video.js 5 were deprecated.
 
 As always, deprecated methods will log warnings in the browser console with a suggestion as to how to avoid them, if desired. Some of the key deprecations are below, along with examples of how to avoid them and support both Video.js 5 and 6 simultaneously:
 
@@ -91,3 +91,8 @@ var vjsDom = videojs.dom || videojs;
 
 vjsDom.addClass(el, 'my-class');
 ```
+
+## Removals
+Some methods (but not all) that were deprecated in 5 are removed in 6. These will now cause errors to be thrown.
+
+- `Component.extend`
