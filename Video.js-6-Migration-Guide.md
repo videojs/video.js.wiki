@@ -95,4 +95,21 @@ vjsDom.addClass(el, 'my-class');
 ## Removals
 Some methods (but not all) that were deprecated in 5 are removed in 6. These will now cause errors to be thrown.
 
-- `Component.extend`
+### `Component.extend`
+
+Instead of calling `Component.extend()` to create new components, use `videojs.extend()` or ES6 classes:
+
+```js
+var MyComponent = videojs.extend(Component, {...});
+
+videojs.registerComponent('MyComponent', MyComponent);
+```
+
+or
+
+```js
+class MyComponent extends Component {...};
+
+videojs.registerComponent('MyComponent', MyComponent);
+```
+
