@@ -89,7 +89,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-socialShare](https://github.com/jmccraw/videojs-socialShare): Creates a Twitter and/or Facebook social share button on hover over the video player.
 * [videojs-afk-monitor](https://github.com/TylerZubke/Videojs-AFK-Monitor): Prompts user to continue watching after certain period of inactivity.
 * [videojs-sc](https://github.com/jpriebe/videojs-sc): Adobe Analytics (SiteCatalyst)
-* [videojs-abloop] (https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
+* [videojs-abloop](https://github.com/horsepress/videojs-abloop): Allows looping of a section of a video
 * [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
 * [videojs-bug](https://github.com/teamcoco/videojs-bug): Adds a TV-style logo bug with configurable options to your video.
 * [videojs-upnext](https://github.com/fgodino/videojs-upnext): Displays a countdown with the same style as Youtube's when the video ends.
