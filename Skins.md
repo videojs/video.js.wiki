@@ -5,7 +5,7 @@ When you add a skin to this page, have a look at how others have done so, it sho
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # [Skins](#plugins)
-* [New Skin video-js-6.2.6](https://github.com/maluklo) - VideoJS skin volume vertical.
+* [New Skin video-js-6.2.7](https://github.com/maluklo) - VideoJS skin volume vertical.
 * [New Skin video-js-5.20.3](https://github.com/maluklo) - VideoJS skin.
 * [Videojs skin generator](http://www.scriptsmashup.com/Video_Skin_Generator/Videojs/videojs-skin-generator.html) Create your own Videojs skin with this Videojs skin generator tool - Created by onigetoc for [ScriptsMashup](http://scriptsmashup.com)
 * <s>[example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.</s>
