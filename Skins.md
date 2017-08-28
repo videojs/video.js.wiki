@@ -17,3 +17,5 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [OGZ Video.js Skin] (http://codepen.io/joshriddle/pen/ZpAZjk) - A simple and clean black and green skin for Video.js.
 * [Netflix] (https://codepen.io/benjipott/pen/JELELN) - A simple Netflix skin for Video.js.
 * [iPlayer Skin](https://github.com/VD39/videojs-iplayer-skin) - A Video.JS skin modelled on iPlayer.
+* [iPlayer Skin (New Version)](https://github.com/VD39/videojs-iplayer-skin1) - A Video.JS skin modelled on the new iPlayer theme.
+
