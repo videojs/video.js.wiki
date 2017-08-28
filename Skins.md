@@ -16,6 +16,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Tube](https://codecanyon.net/item/tube-skin-retina-for-videojs/17661814) - Skin with Tube style, unlimited colors, retina ready & fully responsive.
 * [OGZ Video.js Skin] (http://codepen.io/joshriddle/pen/ZpAZjk) - A simple and clean black and green skin for Video.js.
 * [Netflix] (https://codepen.io/benjipott/pen/JELELN) - A simple Netflix skin for Video.js.
-* [iPlayer Skin](https://github.com/VD39/videojs-iplayer-skin) - A Video.JS skin modelled on iPlayer.
-* [iPlayer Skin (New Version)](https://github.com/VD39/videojs-iplayer-skin1) - A Video.JS skin modelled on the new iPlayer theme.
+* [iPlayer Skin](https://github.com/VD39/videojs-iplayer-skin) - A Video.JS skin modelled on iPlayer (For version 5).
+* [iPlayer Skin (New Version)](https://github.com/VD39/videojs-iplayer-skin1) - A Video.JS skin modelled on the new iPlayer theme (For version 6).
 
