@@ -92,6 +92,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-stopButton](https://github.com/d2chau/videojs-stopButton): A video.js plugin that displays a stop button in the control bar.
 * [videojs-bug](https://github.com/teamcoco/videojs-bug): Adds a TV-style logo bug with configurable options to your video.
 * [videojs-upnext](https://github.com/fgodino/videojs-upnext): Displays a countdown with the same style as Youtube's when the video ends.
+* [videojs-event-tracking](https://github.com/spodlecki/videojs-event-tracking): Track events with VideoJS and keep an eye on performance metrics. (Useful with Google Analytics, Amplitude, Mixpanel, Piwik, and other event tracking platforms)
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
