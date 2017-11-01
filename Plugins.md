@@ -45,6 +45,8 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-watermark](https://github.com/xbgmsharp/videojs-watermark): Display a watermark/overlay on top of the video.
 * [videojs-cuepoints](https://github.com/cladera/videojs-cuepoints): Sync actions with the media timeline.
 * [videojs-rangeslider](https://github.com/danielcebrian/rangeslider-videojs): Create a range slider to select a region of a video in video-js.
+* [videojs-marquee-overlay-scrolling-text](https://github.com/Lethea/videojs-marquee-overlay-scrolling-text): Scrolling text with marquee plugin integration. ( Useful for webtv station )
+* [videojs-dynamic-overlay](https://github.com/Lethea/videojs-dynamic-overlay): Dynamic text change location with given duration. It's for website that has private content and prevent screen capture easily ( Useful for education system )
 * [videojs-ga](https://github.com/mickey/videojs-ga): Google Analytics plugin for video.js
 * [videojs-relatedCarousel](https://github.com/funnyordie/videojs-relatedCarousel): Button that when clicked shows a list of images that link to urls. Envisioned as a way to show related content inside the player.
 * [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
@@ -93,7 +95,6 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-bug](https://github.com/teamcoco/videojs-bug): Adds a TV-style logo bug with configurable options to your video.
 * [videojs-upnext](https://github.com/fgodino/videojs-upnext): Displays a countdown with the same style as Youtube's when the video ends.
 * [videojs-event-tracking](https://github.com/spodlecki/videojs-event-tracking): Track events with VideoJS and keep an eye on performance metrics. (Useful with Google Analytics, Amplitude, Mixpanel, Piwik, and other event tracking platforms)
-
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
