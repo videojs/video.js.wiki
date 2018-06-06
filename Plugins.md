@@ -35,6 +35,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-endcard](https://github.com/theonion/videojs-endcard): Simple, customizable end card solution for VideoJS.
 * [videojs-vast](https://github.com/theonion/videojs-vast-plugin): A VideoJS plugin to play pre-roll videos from a VAST feed.
 * [videojs-vpaid](https://github.com/Manbearpixel/videojs-vpaid): A VideoJS plugin to play pre-roll videos from a VPAID feed; supports numerous VPAID event firings as well as ad timeout.
+* [videojs-vast-vpaid-waterfall](https://github.com/DoomTay/videojs-vast-vpaid-waterfall): Adds user-configurable VAST and VPAID preroll, midroll, and postroll with fallback ads.
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): easily create a playlist of videos. Gives some methods to videojs and provides useful events to allow customization.
