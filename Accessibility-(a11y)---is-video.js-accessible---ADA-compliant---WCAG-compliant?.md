@@ -1,0 +1,1 @@
+See https://github.com/videojs/video.js/issues/3688#issuecomment-397507441
