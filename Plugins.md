@@ -49,6 +49,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-marquee-overlay-scrolling-text](https://github.com/Lethea/videojs-marquee-overlay-scrolling-text): Scrolling text with marquee plugin integration. ( Useful for webtv station )
 * [videojs-dynamic-overlay](https://github.com/Lethea/videojs-dynamic-overlay): Dynamic text change location with given duration. It's for website that has private content and prevent screen capture easily ( Useful for education system )
 * [videojs-ga](https://github.com/mickey/videojs-ga): Google Analytics plugin for video.js
+* [videojs-related](https://github.com/izvestia/videojs-related): Button that when clicked shows a list of images that link to urls. Envisioned as a way to show related content inside the player.
 * [videojs-relatedCarousel](https://github.com/funnyordie/videojs-relatedCarousel): Button that when clicked shows a list of images that link to urls. Envisioned as a way to show related content inside the player.
 * [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
 * [videojs-progressTips](https://github.com/mickey/videojs-progressTips): Tooltip on hover of the progressbar with the time.
