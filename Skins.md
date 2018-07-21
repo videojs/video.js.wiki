@@ -12,7 +12,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
 * [Sublime](https://github.com/cabin/videojs-sublime-skin) - Created by Cabin for [omfgco](http://omfgco.com)
 * [Sublime for videojs v5 & v6](https://github.com/zanechua/videojs-sublime-inspired-skin) - Updated for videojs V5 & V6
-* [Flat](http://codecanyon.net/item/flat-skin-retina-for-videojs-4/12996945) - Skin with Flat style, unlimited colors, change color with LESS file. Support video.js [v5](http://codecanyon.net/item/flat-skin-retina-for-videojs-5/14291168)
+* [Flat](https://codecanyon.net/item/flat-skin-retina-for-videojs/14291168) - Skin with Flat style, unlimited colors, change color with LESS file.
 * [Tube](https://codecanyon.net/item/tube-skin-retina-for-videojs/17661814) - Skin with Tube style, unlimited colors, retina ready & fully responsive.
 * [OGZ Video.js Skin] (http://codepen.io/joshriddle/pen/ZpAZjk) - A simple and clean black and green skin for Video.js.
 * [Netflix] (https://codepen.io/benjipott/pen/JELELN) - A simple Netflix skin for Video.js.
