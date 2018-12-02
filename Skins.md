@@ -5,8 +5,7 @@ When you add a skin to this page, have a look at how others have done so, it sho
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # [Skins](#plugins)
-* [Skin videojs v6](https://github.com/maluklo) - VideoJS skin.
-* [Skin videojs v5](https://github.com/maluklo) - VideoJS skin.
+* [Skin videojs v6 & v7](https://github.com/maluklo/Newskin-videojs-v6-v7) - VideoJS Newskin.
 * [Videojs skin generator](http://www.scriptsmashup.com/Video_Skin_Generator/Videojs/videojs-skin-generator.html) Create your own Videojs skin with this Videojs skin generator tool - Created by onigetoc for [ScriptsMashup](http://scriptsmashup.com)
 * <s>[example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.</s>
 * [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
