@@ -18,7 +18,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Netflix](https://codepen.io/benjipott/pen/JELELN) - A simple Netflix skin for Video.js.
 * [iPlayer Skin](https://github.com/VD39/videojs-iplayer-skin) - A Video.JS skin modelled on iPlayer (For version 5).
 * [iPlayer Skin (New Version)](https://github.com/VD39/videojs-iplayer-skin1) - A Video.JS skin modelled on the new iPlayer theme (For version 6).
-* [videojs-mobile-ui](https://github.com/mister-ben/videojs-mobile-ui) - Mobile UI for Video.js includes touch countrol and fullscreen controll.
+* [videojs-mobile-ui](https://github.com/mister-ben/videojs-mobile-ui) - Mobile UI for Video.js includes touch countroll and fullscreen controll.
 
 
 
