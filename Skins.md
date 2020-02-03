@@ -15,6 +15,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Tube](https://codecanyon.net/item/tube-skin-retina-for-videojs/17661814) - Skin with Tube style, unlimited colors, retina ready & fully responsive.
 * [Air](https://codecanyon.net/item/air-skin-retina-for-videojs/22886702) - Skin with Air style, unlimited colors, retina ready & fully responsive.
 * [Fuzzy](https://codecanyon.net/item/fuzzy-skin-retina-for-videojs/25162597) - Skin with Fuzzy style, unlimited colors, retina ready & fully responsive.
+* [Soccer](https://codecanyon.net/item/soccer-skin-for-videojs/25296862) - Skin with Soccer style, unlimited colors, retina ready & fully responsive.
 * [OGZ Video.js Skin](http://codepen.io/joshriddle/pen/ZpAZjk) - A simple and clean black and green skin for Video.js.
 * [Netflix](https://codepen.io/benjipott/pen/JELELN) - A simple Netflix skin for Video.js.
 * [iPlayer Skin](https://github.com/VD39/videojs-iplayer-skin) - A Video.JS skin modelled on iPlayer (For version 5).
