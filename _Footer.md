@@ -1,1 +1,1 @@
-https://github.com/videojs/video.js.wiki.git
+https://github.com/videojs/video.js.wiki.git  `Page not avaiable now.`
