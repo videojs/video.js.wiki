@@ -23,6 +23,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-mobile-ui](https://github.com/mister-ben/videojs-mobile-ui) - Mobile UI for Video.js includes touch countroll and fullscreen controll.
 * [Lime](https://pztxb.csb.app/) - Slightly changed v7 default skin. Lightweight, optically reduced and very simple to brand. See [SCSS file](https://codesandbox.io/s/videojs-7-lime-skin-pztxb?file=/skin.scss).
 * [Luxmty Skin Videojs 7](https://ko-fi.com/s/edb613e555) - Skin for videojs with dark red and white color combination. (Videojs 7)
-* [Luxmty Skin Videojs 8](https://ko-fi.com/s/9194d0cea1) - Skin for videojs with dark red and white color combination (Videojs 8).
+* [Luxmty Skin Videojs 8.3.0](https://ko-fi.com/s/9194d0cea1) - Skin for videojs with dark red and white color combination (Videojs 8).
 
 
