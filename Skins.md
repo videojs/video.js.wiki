@@ -22,6 +22,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [iPlayer Skin (New Version)](https://github.com/VD39/videojs-iplayer-skin1) - A Video.JS skin modelled on the new iPlayer theme (For version 6).
 * [videojs-mobile-ui](https://github.com/mister-ben/videojs-mobile-ui) - Mobile UI for Video.js includes touch countroll and fullscreen controll.
 * [Lime](https://pztxb.csb.app/) - Slightly changed v7 default skin. Lightweight, optically reduced and very simple to brand. See [SCSS file](https://codesandbox.io/s/videojs-7-lime-skin-pztxb?file=/skin.scss).
-* [Luxmty Skin Videojs 8](https://codepen.io/emiliosg11/pen/XWPMqWj) - Skin for videojs with dark red and white color combination (Videojs 8).
+* [Luxmty Skin Videojs 8](https://github.com/EmilioSG11/videojs-luxmty-skin) - Skin for videojs with dark red and white color combination (Videojs 8).
 
 
