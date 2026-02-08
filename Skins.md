@@ -24,5 +24,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Lime](https://pztxb.csb.app/) - Slightly changed v7 default skin. Lightweight, optically reduced and very simple to brand. See [SCSS file](https://codesandbox.io/s/videojs-7-lime-skin-pztxb?file=/skin.scss).
 * [Luxmty Skin Videojs 8](https://github.com/EmilioSG11/videojs-luxmty-skin) - Skin for videojs with dark red and white color combination. (You can change for other colors).
 * [Cosmos Skin Videojs 8](https://github.com/EmilioSG11/videojs-cosmos-skin) - Skin for videojs with dark red and white color combination ( You can change for other colors). Control Icons with Bootstrap icons and vjs icons. (Videojs 8.6.x/8.10.0+ version).
+* [Sleev skin video.js v8 Free](https://github.com/FutileZero/Sleev) - (VideoJS 8 skin Sleev).
 
 
