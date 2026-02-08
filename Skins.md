@@ -6,7 +6,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # [Skins](#plugins)
 * [Videojs Theme Kit](https://videojs-theme-kit-site.vercel.app/) - Videojs plugin to easily customize and apply skins to Video.js players. Comes with four unique pre-built themes. (Compatible with v8 ,v7 ,v6 ,v5)
-* <s>[Skin videojs v6 & v7](https://github.com/maluklo/Newskin-videojs-v6-v7) - VideoJS Newskin.</s>
+* <s>[Sleev skin video.js v8 Free](https://github.com/FutileZero/Sleev) - VideoJS skin Sleev.</s>
 * <s>[Videojs skin generator](http://www.scriptsmashup.com/Video_Skin_Generator/Videojs/videojs-skin-generator.html) Create your own Videojs skin with this Videojs skin generator tool - Created by onigetoc for [ScriptsMashup](http://scriptsmashup.com) </s>
 * <s>[example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.</s>
 * [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
