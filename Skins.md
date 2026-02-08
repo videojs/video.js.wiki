@@ -6,6 +6,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # [Skins](#plugins)
 * [Videojs Theme Kit](https://videojs-theme-kit-site.vercel.app/) - Videojs plugin to easily customize and apply skins to Video.js players. Comes with four unique pre-built themes. (Compatible with v8 ,v7 ,v6 ,v5)
+* [Sleev skin video.js v8 Free](https://github.com/FutileZero/Sleev) - (VideoJS 8 skin Sleev).
 * <s>[Videojs skin generator](http://www.scriptsmashup.com/Video_Skin_Generator/Videojs/videojs-skin-generator.html) Create your own Videojs skin with this Videojs skin generator tool - Created by onigetoc for [ScriptsMashup](http://scriptsmashup.com) </s>
 * <s>[example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.</s>
 * [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
@@ -24,6 +25,5 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [Lime](https://pztxb.csb.app/) - Slightly changed v7 default skin. Lightweight, optically reduced and very simple to brand. See [SCSS file](https://codesandbox.io/s/videojs-7-lime-skin-pztxb?file=/skin.scss).
 * [Luxmty Skin Videojs 8](https://github.com/EmilioSG11/videojs-luxmty-skin) - Skin for videojs with dark red and white color combination. (You can change for other colors).
 * [Cosmos Skin Videojs 8](https://github.com/EmilioSG11/videojs-cosmos-skin) - Skin for videojs with dark red and white color combination ( You can change for other colors). Control Icons with Bootstrap icons and vjs icons. (Videojs 8.6.x/8.10.0+ version).
-* [Sleev skin video.js v8 Free](https://github.com/FutileZero/Sleev) - (VideoJS 8 skin Sleev).
 
 
